@@ -25,4 +25,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am Clement (Kai Hei) Chu, a fourth year BSc student at the University of Toronto, studying Mathematics and Statistics. I am interested in probability theory and the mathematical foundations of generative modeling, particularly score-based and diffusion methods.
+I am Clement (Kai Hei) Chu, a fourth year BSc student at the University of Toronto, studying Mathematics and Statistics. I am interested in statistical inference, probability theory, and the mathematical foundations of generative modeling, particularly score-based and diffusion methods.
