@@ -7,7 +7,8 @@ cv:
 
   summary: >
     Fourth-year undergraduate student at the University of Toronto specializing
-    in probability, statistics, and the mathematical foundations of generative modeling,
+    in probability and statistics, with interests in statistical inference,
+    probability theory, and the mathematical foundations of generative modeling,
     particularly score-based and diffusion methods.
 
   social_networks:
@@ -15,19 +16,61 @@ cv:
       username: clementc52
 
   sections:
+    Experience:
+      - company: University of Toronto, Department of Statistical Sciences
+        position: Teaching Assistant, STA130 (An Introduction to Statistical Reasoning and Data Science)
+        start_date: Fall 2026
+        end_date: Fall 2026
+        summary: Led weekly tutorials for 23 students, graded assessments, and held office hours.
+
+      - company: Aleph 0
+        position: Mathematical Content Developer
+        start_date: Fall 2026
+        end_date: Fall 2026
+        summary: Developed mathematical scripts and storyboards on partial differential equations and spectral geometry for educational videos.
+
+      - company: Canadian Open Mathematics Challenge (COMC)
+        position: Grader
+        start_date: 2025
+        end_date: 2025
+        summary: Evaluated written mathematical proofs and solutions.
 
     Education:
       - institution: University of Toronto
-        area: Mathematics and Its Applications Specialist in Probability and Statistics
+        area: Mathematics Specialist in Probability and Statistics
         studyType: HBSc
         start_date: 2023
         end_date: 2027
         highlights:
-          - "Relevant Coursework: Real Analysis, Complex Variables, Theory of Statistics, Theory of Statistical Inference, Statistical Computation, Time Series, Regression Analysis, Group Theory, Sampling Theory, Nonlinear Optimization Theory"
+          - "cGPA: 3.78/4.00. Most recent sGPA (Winter 2026 & Summer 2026): 4.00/4.00"
+          - "Selected Completed Coursework: Real Analysis (A+), Theory of Statistical Inference (A+), Statistical Computation (A+), Time Series (A+), Regression Analysis (A+), Probability Theory (A+), Group Theory (A+), Optimization (A+), Statistical Machine Learning I (A+)"
+          - "Upcoming Coursework: Statistical Machine Learning II, Multivariate Methods, Stochastic Processes, Formal Proof Verification, Functional Analysis"
+
+    Supervised Reading Courses:
+      - name: Locally Convex Spaces and Infinite-Dimensional Convex Duality (Winter 2027)
+        summary: >
+          Supervised by Prof. Ilia Binder. Planned study of functional analysis (Hahn–Banach, spectral theorems,
+          compact and self-adjoint operators, open mapping and closed graph theorems), locally convex topological
+          vector spaces, continuous dual spaces, geometric separation, and infinite-dimensional convex duality,
+          emphasizing the Fenchel–Moreau theorem and its relevance to statistical machine learning.
+
+      - name: Weak Convergence of Probability Measures on Polish Spaces (Fall 2026)
+        summary: >
+          Supervised by Prof. Ilia Binder. Final grade: A+ (pending official posting). Studied measure-theoretic
+          probability theory, including measure construction, Lebesgue integration, modes of convergence, uniform
+          integrability, laws of large numbers, and Kolmogorov’s three-series theorem. Authored a manuscript
+          establishing weak⋆ compactness of positive normalized linear functionals on C([0, 1]; ℝ) via probabilistic
+          arguments and the Riesz representation theorem, without invoking the Banach–Alaoglu theorem.
+
+      - name: Annealed Langevin Dynamics and Generative Modeling (Summer 2026)
+        summary: >
+          Supervised by Prof. Ricardo Baptista. Final grade: A+. Studied stochastic calculus, score matching, and
+          diffusion models. Conducted numerical experiments on score estimation and Langevin step-size scaling.
+          Presented results at the departmental summer research presentations to students and faculty.
 
     Interests:
-      - name: Statistical Inference and Theoretical Machine Learning
-        keywords: "Probability theory, Stochastic processes, Generative modeling, Score-based diffusion methods, Statistical inference, Theoretical statistics"
+      - name: Research Interests
+        keywords: "Statistical inference, probability theory, and the mathematical foundations of generative modeling"
 
     Publications:
       - title: Preservation of Baire Spaces under Homeomorphisms
@@ -41,16 +84,17 @@ cv:
           using methods from general topology and analysis.
 
     Projects:
-      - name: Annealed Langevin Dynamics and Diffusion Models
+      - name: Weak⋆ Compactness and Probability Measures on [0, 1]
         start_date: 2026
+        url: https://drive.google.com/file/d/10--QJ6GEHY-Kg2FKxH4FwhNCF_w8I8O3/view?usp=sharing
         summary: >
-          Reading course supervised by Prof. Ricardo Baptista at the University
-          of Toronto on score-based generative modeling and diffusion methods.
-        highlights:
-          - Score-based modeling
-          - Langevin dynamics
-          - Fokker–Planck equations
-          - Reverse-time SDEs
+          Paper for MAT495 (Independent Readings in Mathematics), Fall 2026, supervised by Prof. Ilia Binder.
+
+      - name: A Theoretical Study of Annealed Langevin Dynamics and Its Applications to Generative Modeling and Score Matching
+        start_date: 2026
+        url: https://drive.google.com/file/d/1QR3_uibPP7o1bLFwlGPnrsGvg72CVkzy/view?usp=sharing
+        summary: >
+          Paper for STA496 (Readings in Statistics), Summer 2026, supervised by Prof. Ricardo Baptista.
 
       - name: Spectral Graph Theory (Directed Reading Project)
         start_date: 2025-01
@@ -77,6 +121,7 @@ cv:
 
       - name: Are Improper Priors Objective in Statistical Inference?
         start_date: 2026
+        url: https://drive.google.com/file/d/1ev0uMBKdLscWgDWZBoyVxHiV5bSPaEHL/view?usp=sharing
         summary: >
           Final course project for STA422/2162 under Prof. Michael Evans.
         highlights:
@@ -100,7 +145,13 @@ cv:
           - pandas
 
     Awards:
-      - title: Dean’s List Scholar
+      - title: New College Council In-Course Scholarship
+        date: 2026
+
+      - title: Dean’s List Scholar (2025–2026)
+        date: 2025-2026
+
+      - title: Dean’s List Scholar (2024–2025)
         date: 2024-2025
 
     Languages:
